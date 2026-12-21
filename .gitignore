@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 编辑器和系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 打包产物
+*.zip
+*.rar
+*.7z
+
+# 内部调研、设计、交接资料（仅保留本地，不发布到公开仓库）
+能管系统需求矩阵表_V1.0.xlsx
+能管系统可视化大屏设计方案_V0.1.docx
+离职交接说明_*.docx
+docs/archive/
